@@ -1,14 +1,15 @@
-package com.klu.lepsx;
+package klu.lepsx;
 
-import com.klu.leps.builder.Report;
-import com.klu.leps.builder.ReportBuilder;
-import com.klu.leps.io.FileIO;
-import com.klu.leps.loan.HomeLoan;
-import com.klu.leps.loan.Loan;
-import com.klu.leps.model.Installment;
-import com.klu.leps.model.Prepayment;
-import com.klu.leps.strategy.FixedRatePolicy;
-import com.klu.leps.strategy.RatePolicy;
+import builder.Report;
+import builder.ReportBuilder;
+import io.FileIO;
+import klu.leps.model.Installment;
+import klu.leps.model.Prepayment;
+import loan.HomeLoan;
+import loan.Loan;
+import strategy.FixedRatePolicy;
+import strategy.RatePolicy;
+
 import java.util.Scanner;
 
 public class MainApp {
